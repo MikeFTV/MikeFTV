@@ -25,7 +25,7 @@ My guiding line: **performance, scalability and maintainability, from code to pr
 
 | Tool | The problem it solves | Try it |
 |---|---|---|
-| [wormsign](https://github.com/nukoe-labs/wormsign) | Did a Shai-Hulud or Miasma worm get into one of my repositories, on any branch? Checks through the GitHub API, nothing cloned or run. | `pnpm dlx github:nukoe-labs/wormsign <user>` |
+| [wormsign](https://github.com/MikeFTV/wormsign) | Did a Shai-Hulud or Miasma worm get into one of my repositories, on any branch? Checks through the GitHub API, nothing cloned or run. | `pnpm dlx github:MikeFTV/wormsign <user>` |
 | [closedbox](https://github.com/nukoe-labs/closedbox) | Run a coding agent that sees only your project, reaches only the sites you approve and never sees your API keys. | [Quick start](https://github.com/nukoe-labs/closedbox#start-in-30-seconds) |
 | [awesome-coding-agent-security](https://github.com/nukoe-labs/awesome-coding-agent-security) | Attacks, advisories and defenses for AI coding agents, with sources. | Read the list |
 | [lofinity](https://github.com/nukoe-labs/lofinity) | A jazz café radio that never repeats, in one HTML tag. | [Listen](https://www.nukoe.com/lofi/) |
@@ -115,7 +115,7 @@ Mon fil rouge : **performance, scalabilité et maintenabilité, du code à la pr
 
 Je contribue aux projets que j'utilise au quotidien : la liste de mes [pull requests](https://github.com/pulls?q=is%3Apr+author%3AMikeFTV+-user%3AMikeFTV) est publique.
 
-🛡️ Sécurité des agents de codage IA : [awesome-coding-agent-security](https://github.com/nukoe-labs/awesome-coding-agent-security) (incidents, avis et défenses, sources primaires) et [wormsign](https://github.com/nukoe-labs/wormsign) (vers d'agents dans un compte GitHub).
+🛡️ Sécurité des agents de codage IA : [awesome-coding-agent-security](https://github.com/nukoe-labs/awesome-coding-agent-security) (incidents, avis et défenses, sources primaires) et [wormsign](https://github.com/MikeFTV/wormsign) (vers d'agents dans un compte GitHub).
 
 ## Contact
 
