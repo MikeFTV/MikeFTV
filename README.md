@@ -25,8 +25,8 @@ My guiding line: **performance, scalability and maintainability, from code to pr
 
 | Tool | The problem it solves | Try it |
 |---|---|---|
-| [wormsign](https://github.com/MikeFTV/wormsign) | Did a Shai-Hulud or Miasma worm get into one of my repositories, on any branch? Checks through the GitHub API, nothing cloned or run. | `pnpm dlx github:MikeFTV/wormsign <user>` |
-| [closedbox](https://github.com/nukoe-labs/closedbox) | Run a coding agent that sees only your project, reaches only the sites you approve and never sees your API keys. | [Quick start](https://github.com/nukoe-labs/closedbox#start-in-30-seconds) |
+| [wormsign](https://github.com/MikeFTV/wormsign) | Did a Shai-Hulud or Miasma worm get into one of my repositories, on any branch? Checks through the GitHub API, nothing cloned or run. | `npx @mikeftv/wormsign <user>` |
+| [closedbox](https://github.com/nukoe-labs/closedbox) | Run a coding agent that sees only your project, reaches only the sites you approve and never sees your API keys. | `pnpm dlx github:nukoe-labs/closedbox claude` |
 | [awesome-coding-agent-security](https://github.com/nukoe-labs/awesome-coding-agent-security) | Attacks, advisories and defenses for AI coding agents, with sources. | Read the list |
 | [lofinity](https://github.com/nukoe-labs/lofinity) | A jazz café radio that never repeats, in one HTML tag. | [Listen](https://www.nukoe.com/lofi/) |
 | [osrm-spoken-instructions](https://github.com/nukoe-labs/osrm-spoken-instructions) | Turn OSRM route steps into short spoken directions, French and English. | [README](https://github.com/nukoe-labs/osrm-spoken-instructions#readme) |
